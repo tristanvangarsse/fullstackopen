@@ -11,12 +11,12 @@ const App = () => {
         <button onClick={() => setNeutral(neutral + 1)}>Neutral</button>
         <button onClick={() => setBad(bad + 1)}>Bad</button>
         <h2>Statistics</h2>
-        <p>{good}</p>
-        <p>{neutral}</p>
-        <p>{bad}</p>
+        <p>Good: {good}</p>
+        <p>Neutral: {neutral}</p>
+        <p>Bad: {bad}</p>
         <p>Total: {good + neutral + bad}</p>
-        <p>Average: {good + neutral + bad > 0 ? (good - bad) / (good + neutral + bad) : 'No feedback given'}</p>
-        <p>Positive: {good + neutral + bad > 0 ? (good / (good + neutral + bad)) * 100 : 'No feedback given'}</p>
+        <p>Average: {(good + neutral + bad) > 0 ? (good - bad) / (good + neutral + bad) : 'No feedback'}</p>
+        <p>Positive: {(good + neutral + bad) > 0 ? good / (good + neutral + bad) * 100 : 'No feedback'}</p>
     </div>
 }
 
